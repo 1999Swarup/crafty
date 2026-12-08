@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aditri Craftworks – Handmade Christmas Candles</title>
+  <meta name="description" content="Handmade snowflake and Christmas tree candles by Aditri Craftworks. Order now at festive offer prices.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="" width="32" height="32"> Aditri Craftworks</a>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#order">Order</a>
+      <a href="#feedback">Feedback</a>
+      <a href="tel:+918969601878" class="call">📞 Call</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Handmade Christmas Candles</h1>
+      <p>Snowflakes and Christmas trees, poured by hand to light up your festive season.</p>
+      <p class="offer">🎄 Festive Offer: Trees <s>₹80</s> <b>₹60</b> · Snowflakes <s>₹60</s> <b>₹40</b></p>
+      <a class="btn" href="#shop">Shop now</a>
+    </section>
+
+    <section id="shop" class="section">
+      <h2>Our Candles</h2>
+      <div class="grid" id="products"></div>
+      <p class="bulk">Ordering in bulk? <a href="tel:+918969601878">Call 8969601878</a> for special offers.</p>
+    </section>
+
+    <section id="order" class="section alt">
+      <h2>Place an Order Request</h2>
+      <p class="muted">No online payment needed. We'll contact you to confirm your order and delivery.</p>
+      <div class="cart" id="cart"><p class="muted">Your cart is empty. Add candles above.</p></div>
+      <form id="orderForm" class="form">
+        <label>Full name<input name="name" required maxlength="100" autocomplete="name"></label>
+        <label>Phone<input name="phone" type="tel" required pattern="[0-9+\- ]{10,15}" autocomplete="tel"></label>
+        <label>Email (optional)<input name="email" type="email" maxlength="120" autocomplete="email"></label>
+        <label class="full">Delivery address<textarea name="address" required maxlength="500" rows="3"></textarea></label>
+        <label class="full">Notes (optional)<textarea name="notes" maxlength="500" rows="2"></textarea></label>
+        <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn full" type="submit">Send order request</button>
+        <p class="status full" role="status"></p>
+      </form>
+    </section>
+
+    <section id="feedback" class="section">
+      <h2>Share Your Feedback</h2>
+      <form id="feedbackForm" class="form">
+        <label>Name<input name="name" required maxlength="100"></label>
+        <label>Rating
+          <select name="rating" required>
+            <option value="5">★★★★★ Excellent</option>
+            <option value="4">★★★★ Good</option>
+            <option value="3">★★★ Okay</option>
+            <option value="2">★★ Poor</option>
+            <option value="1">★ Bad</option>
+          </select>
+        </label>
+        <label class="full">Your feedback<textarea name="message" required maxlength="1000" rows="4"></textarea></label>
+        <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn full" type="submit">Submit feedback</button>
+        <p class="status full" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Aditri Craftworks · <a href="mailto:aditrichowdhury99@gmail.com">aditrichowdhury99@gmail.com</a> · <a href="tel:+918969601878">8969601878</a></p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
